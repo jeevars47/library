@@ -1,0 +1,29 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h2>Update Books</h2>
+        <form method="post">
+            {% csrf_token%}
+            Book NO: <input type="text" name="bno" value="{{b.bno}}"><br>
+            Book NAME: <input type="text" name="bname" value="{{b.bname}}"><br>
+            Book YEAR: <input type="text" name="byear" value="{{b.byear}}"><br>
+            Book PRICE: <input type="text" name="bprice" value="{{b.bprice}}"><br>
+
+            <input type="submit" value="UPDATE RECORD">
+
+
+
+
+        </form>
+
+
+
+    </center>
+    
+</body>
+</html>
